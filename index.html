@@ -465,5 +465,67 @@
     });
   })();
 </script>
+
+<!-- AHM7 Store popup -->
+<div id="storePopup" role="dialog" aria-modal="true" aria-label="AHM7 Official Store" hidden>
+  <div class="sp-backdrop" data-sp-close></div>
+  <div class="sp-card">
+    <button class="sp-close" type="button" aria-label="Close" data-sp-close>&times;</button>
+    <img class="sp-logo" src="data:image/jpeg;base64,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" alt="AHM7 logo">
+    <h2 class="sp-title">AHM7 Official Store</h2>
+    <p class="sp-domain">ahm7official.store</p>
+    <ul class="sp-lines">
+      <li data-sp="l1">Premium digital products, ek hi jagah</li>
+      <li data-sp="l2">Instant delivery, auto-verified payments</li>
+      <li data-sp="l3">Warranty ke saath trusted store — 260k+ community</li>
+    </ul>
+    <a class="sp-btn" href="https://ahm7official.store" target="_blank" rel="noopener">Visit Store &rarr;</a>
+  </div>
+</div>
+<style>
+  #storePopup{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:18px}
+  #storePopup[hidden]{display:none}
+  .sp-backdrop{position:absolute;inset:0;background:rgba(4,10,24,.72);backdrop-filter:blur(3px)}
+  .sp-card{position:relative;width:100%;max-width:360px;background:#0b1730;color:#eef3ff;border:1px solid rgba(120,170,255,.35);border-radius:18px;padding:26px 24px 24px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.5);animation:spIn .35s ease}
+  @keyframes spIn{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+  .sp-close{position:absolute;top:8px;right:12px;background:none;border:0;color:#9fb4d8;font-size:28px;line-height:1;cursor:pointer;padding:6px}
+  .sp-close:hover{color:#fff}
+  .sp-logo{width:72px;height:72px;border-radius:16px;object-fit:cover;margin:0 auto 12px;display:block}
+  .sp-title{margin:0;font-size:22px;letter-spacing:.2px}
+  .sp-domain{margin:4px 0 14px;color:#7fd4ff;font-size:14px;font-weight:600}
+  .sp-lines{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px;font-size:15px;color:#c9d8f5}
+  .sp-lines li::before{content:"✓ ";color:#ffd166;font-weight:700}
+  .sp-btn{display:block;background:linear-gradient(135deg,#1e9bff,#7b5cff);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:13px 18px;border-radius:12px}
+  .sp-btn:hover{filter:brightness(1.1)}
+  @media (prefers-reduced-motion: reduce){.sp-card{animation:none}}
+</style>
+<script>
+  (function () {
+    var pkIndo = ['Asia/Karachi','Asia/Jakarta','Asia/Makassar','Asia/Jayapura','Asia/Pontianak'];
+    var tz = '';
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    if (pkIndo.indexOf(tz) === -1) {
+      var en = {
+        l1: 'Premium digital products, all in one place',
+        l2: 'Instant delivery, auto-verified payments',
+        l3: 'Trusted store with warranty — 260k+ community'
+      };
+      Object.keys(en).forEach(function (k) {
+        var el = document.querySelector('[data-sp="' + k + '"]');
+        if (el) el.textContent = en[k];
+      });
+    }
+    var popup = document.getElementById('storePopup');
+    function close() { popup.hidden = true; document.removeEventListener('keydown', onKey); }
+    function onKey(e) { if (e.key === 'Escape') close(); }
+    popup.querySelectorAll('[data-sp-close]').forEach(function (el) {
+      el.addEventListener('click', close);
+    });
+    setTimeout(function () {
+      popup.hidden = false;
+      document.addEventListener('keydown', onKey);
+    }, 1000);
+  })();
+</script>
 </body>
 </html>
